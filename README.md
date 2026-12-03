@@ -4,6 +4,16 @@ Local demo catalogs for WooCommerce and Purple: Apparel, Beauty & Wellness, Digi
 
 **Use only on a new, disposable WordPress site.** These bundles reset sample data, replace store pages, and execute setup PHP. They download WooCommerce and Purple from WordPress.org.
 
+## Basic Woo shop
+
+For a fresh WooCommerce site with Purple and no demo content or extra setup, run this from an empty directory:
+
+```sh
+studio create --blueprint 'https://raw.githubusercontent.com/woocommerce/woo-demo-blueprints/trunk/blueprints/woo-shop.json'
+```
+
+This is a plain JSON Blueprint and does not depend on the Studio library listing. The sample-store ZIPs are separate.
+
 ## Maintainer workflow
 
 - The exporter needs Python 3.9+, Studio CLI, and the five designated demo sites (by default under `~/Studio`; override with `WOO_DEMO_STUDIO_ROOT`). Do not point it at a production or customer database. The source fixture sites are not in this checkout.
