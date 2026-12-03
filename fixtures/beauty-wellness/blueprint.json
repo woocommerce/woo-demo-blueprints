@@ -1,0 +1,256 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "meta": {
+    "title": "Beauty & Wellness",
+    "description": "A local WooCommerce demo catalog with Purple. Face, body, and bath essentials for simple routines.",
+    "author": "Woo Developer Advocacy",
+    "categories": [
+      "WooCommerce",
+      "Site"
+    ]
+  },
+  "landingPage": "/",
+  "preferredVersions": {
+    "php": "8.3",
+    "wp": "latest"
+  },
+  "login": true,
+  "steps": [
+    {
+      "step": "resetData"
+    },
+    {
+      "step": "setSiteOptions",
+      "options": {
+        "blogname": "Beauty & Wellness",
+        "blogdescription": "Face, body, and bath essentials for simple routines.",
+        "permalink_structure": "/%postname%/",
+        "woocommerce_currency": "USD",
+        "woocommerce_allow_tracking": "no"
+      }
+    },
+    {
+      "step": "importWxr",
+      "file": {
+        "resource": "bundled",
+        "path": "/content/site-content.wxr"
+      }
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "wordpress.org/plugins",
+        "slug": "woocommerce"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/woo-demo-store-setup.json",
+      "data": {
+        "resource": "bundled",
+        "path": "/content/store-setup.json"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/woo-demo-prepare-store.php",
+      "data": {
+        "resource": "bundled",
+        "path": "/content/prepare-store.php"
+      }
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php require_once '/wordpress/wp-load.php'; require '/wordpress/wp-content/woo-demo-prepare-store.php';"
+    },
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "wordpress.org/themes",
+        "slug": "purple"
+      },
+      "options": {
+        "activate": false
+      }
+    },
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "bundled",
+        "path": "/theme.zip"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "importWxr",
+      "file": {
+        "resource": "bundled",
+        "path": "/content/products.wxr"
+      }
+    },
+    {
+      "step": "mkdir",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import"
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000011-gentle-cream-cleanser.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000011-gentle-cream-cleanser.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000015-daily-gel-cleanser.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000015-daily-gel-cleanser.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000017-hydrating-toner.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000017-hydrating-toner.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000019-facial-mist.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000019-facial-mist.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000021-light-daily-moisturizer.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000021-light-daily-moisturizer.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000025-rich-night-cream.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000025-rich-night-cream.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000027-facial-oil.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000027-facial-oil.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000029-lip-balm.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000029-lip-balm.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000031-hand-wash.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000031-hand-wash.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000036-hand-cream.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000036-hand-cream.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000038-body-wash.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000038-body-wash.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000040-body-lotion.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000040-body-lotion.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000042-mineral-bath-soak.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000042-mineral-bath-soak.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000046-reusable-cotton-rounds.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000046-reusable-cotton-rounds.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000048-waffle-washcloth-set.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000048-waffle-washcloth-set.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000050-travel-pouch.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000050-travel-pouch.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/woo-demo-media-map.json",
+      "data": {
+        "resource": "bundled",
+        "path": "/content/media-map.json"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/woo-demo-link-media.php",
+      "data": {
+        "resource": "bundled",
+        "path": "/content/link-media.php"
+      }
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php require_once '/wordpress/wp-load.php'; require '/wordpress/wp-content/woo-demo-link-media.php';"
+    },
+    {
+      "step": "setSiteOptions",
+      "options": {
+        "woocommerce_coming_soon": "no",
+        "woocommerce_store_pages_only": "no"
+      }
+    }
+  ]
+}

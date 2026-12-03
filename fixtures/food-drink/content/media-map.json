@@ -1,0 +1,509 @@
+{
+  "store": "food-drink",
+  "expected": {
+    "products": 16,
+    "variations": 12
+  },
+  "terms": [
+    {
+      "taxonomy": "product_type",
+      "slug": "variable",
+      "name": "variable",
+      "parent": ""
+    },
+    {
+      "taxonomy": "product_cat",
+      "slug": "coffee-tea",
+      "name": "Coffee &amp; Tea",
+      "parent": ""
+    },
+    {
+      "taxonomy": "product_type",
+      "slug": "simple",
+      "name": "simple",
+      "parent": ""
+    },
+    {
+      "taxonomy": "product_cat",
+      "slug": "pantry",
+      "name": "Pantry",
+      "parent": ""
+    },
+    {
+      "taxonomy": "product_cat",
+      "slug": "preserves-spreads",
+      "name": "Preserves &amp; Spreads",
+      "parent": ""
+    },
+    {
+      "taxonomy": "product_cat",
+      "slug": "snacks",
+      "name": "Snacks",
+      "parent": ""
+    }
+  ],
+  "media": {
+    "11": {
+      "file": "000011-house-blend-coffee.jpg",
+      "title": "House Blend Coffee",
+      "alt": "House Blend Coffee on a plain light background"
+    },
+    "17": {
+      "file": "000017-decaf-coffee.jpg",
+      "title": "Decaf Coffee",
+      "alt": "Decaf Coffee on a plain light background"
+    },
+    "23": {
+      "file": "000023-earl-grey-tea.jpg",
+      "title": "Earl Grey Tea",
+      "alt": "Earl Grey Tea on a plain light background"
+    },
+    "27": {
+      "file": "000027-chamomile-tea.jpg",
+      "title": "Chamomile Tea",
+      "alt": "Chamomile Tea on a plain light background"
+    },
+    "31": {
+      "file": "000031-hojicha-tea.jpg",
+      "title": "Hojicha Tea",
+      "alt": "Hojicha Tea on a plain light background"
+    },
+    "33": {
+      "file": "000033-extra-virgin-olive-oil.jpg",
+      "title": "Extra-Virgin Olive Oil",
+      "alt": "Extra-Virgin Olive Oil on a plain light background"
+    },
+    "35": {
+      "file": "000035-chili-crisp.jpg",
+      "title": "Chili Crisp",
+      "alt": "Chili Crisp on a plain light background"
+    },
+    "37": {
+      "file": "000037-garlic-herb-salt.jpg",
+      "title": "Garlic Herb Salt",
+      "alt": "Garlic Herb Salt on a plain light background"
+    },
+    "39": {
+      "file": "000039-maple-granola.jpg",
+      "title": "Maple Granola",
+      "alt": "Maple Granola on a plain light background"
+    },
+    "41": {
+      "file": "000041-strawberry-jam.jpg",
+      "title": "Strawberry Jam",
+      "alt": "Strawberry Jam on a plain light background"
+    },
+    "43": {
+      "file": "000043-citrus-marmalade.jpg",
+      "title": "Citrus Marmalade",
+      "alt": "Citrus Marmalade on a plain light background"
+    },
+    "45": {
+      "file": "000045-almond-butter.jpg",
+      "title": "Almond Butter",
+      "alt": "Almond Butter on a plain light background"
+    },
+    "47": {
+      "file": "000047-tahini.jpg",
+      "title": "Tahini",
+      "alt": "Tahini on a plain light background"
+    },
+    "49": {
+      "file": "000049-dark-chocolate-bar.jpg",
+      "title": "Dark Chocolate Bar",
+      "alt": "Dark Chocolate Bar on a plain light background"
+    },
+    "51": {
+      "file": "000051-sea-salt-crackers.jpg",
+      "title": "Sea Salt Crackers",
+      "alt": "Sea Salt Crackers on a plain light background"
+    },
+    "53": {
+      "file": "000053-butter-shortbread.jpg",
+      "title": "Butter Shortbread",
+      "alt": "Butter Shortbread on a plain light background"
+    }
+  },
+  "entries": [
+    {
+      "type": "product",
+      "product_type": "variable",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "variable"
+        ],
+        "product_cat": [
+          "coffee-tea"
+        ]
+      },
+      "slug": "house-blend-coffee",
+      "sku": "DEMO-FOOD_DRINK-HOUSE_BLEND_COFFEE",
+      "image": 11,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "house-blend-coffee",
+      "stock_status": "instock",
+      "slug": "house-blend-coffee",
+      "sku": "DEMO-FOOD_DRINK-HOUSE_BLEND_COFFEE-1",
+      "image": 11,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "house-blend-coffee",
+      "stock_status": "instock",
+      "slug": "house-blend-coffee-2",
+      "sku": "DEMO-FOOD_DRINK-HOUSE_BLEND_COFFEE-2",
+      "image": 11,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "house-blend-coffee",
+      "stock_status": "instock",
+      "slug": "house-blend-coffee-3",
+      "sku": "DEMO-FOOD_DRINK-HOUSE_BLEND_COFFEE-3",
+      "image": 11,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "house-blend-coffee",
+      "stock_status": "instock",
+      "slug": "house-blend-coffee-4",
+      "sku": "DEMO-FOOD_DRINK-HOUSE_BLEND_COFFEE-4",
+      "image": 11,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "variable",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "variable"
+        ],
+        "product_cat": [
+          "coffee-tea"
+        ]
+      },
+      "slug": "decaf-coffee",
+      "sku": "DEMO-FOOD_DRINK-DECAF_COFFEE",
+      "image": 17,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "decaf-coffee",
+      "stock_status": "instock",
+      "slug": "decaf-coffee",
+      "sku": "DEMO-FOOD_DRINK-DECAF_COFFEE-1",
+      "image": 17,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "decaf-coffee",
+      "stock_status": "instock",
+      "slug": "decaf-coffee-2",
+      "sku": "DEMO-FOOD_DRINK-DECAF_COFFEE-2",
+      "image": 17,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "decaf-coffee",
+      "stock_status": "instock",
+      "slug": "decaf-coffee-3",
+      "sku": "DEMO-FOOD_DRINK-DECAF_COFFEE-3",
+      "image": 17,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "decaf-coffee",
+      "stock_status": "instock",
+      "slug": "decaf-coffee-4",
+      "sku": "DEMO-FOOD_DRINK-DECAF_COFFEE-4",
+      "image": 17,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "variable",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "variable"
+        ],
+        "product_cat": [
+          "coffee-tea"
+        ]
+      },
+      "slug": "earl-grey-tea",
+      "sku": "DEMO-FOOD_DRINK-EARL_GREY_TEA",
+      "image": 23,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "earl-grey-tea",
+      "stock_status": "instock",
+      "slug": "earl-grey-tea-loose-leaf",
+      "sku": "DEMO-FOOD_DRINK-EARL_GREY_TEA-1",
+      "image": 23,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "earl-grey-tea",
+      "stock_status": "instock",
+      "slug": "earl-grey-tea-sachets",
+      "sku": "DEMO-FOOD_DRINK-EARL_GREY_TEA-2",
+      "image": 23,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "variable",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "variable"
+        ],
+        "product_cat": [
+          "coffee-tea"
+        ]
+      },
+      "slug": "chamomile-tea",
+      "sku": "DEMO-FOOD_DRINK-CHAMOMILE_TEA",
+      "image": 27,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "chamomile-tea",
+      "stock_status": "instock",
+      "slug": "chamomile-tea-loose-leaf",
+      "sku": "DEMO-FOOD_DRINK-CHAMOMILE_TEA-1",
+      "image": 27,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "chamomile-tea",
+      "stock_status": "outofstock",
+      "slug": "chamomile-tea-sachets",
+      "sku": "DEMO-FOOD_DRINK-CHAMOMILE_TEA-2",
+      "image": 27,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "coffee-tea"
+        ]
+      },
+      "slug": "hojicha-tea",
+      "sku": "DEMO-FOOD_DRINK-HOJICHA_TEA",
+      "image": 31,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "pantry"
+        ]
+      },
+      "slug": "extra-virgin-olive-oil",
+      "sku": "DEMO-FOOD_DRINK-EXTRA_VIRGIN_OLIVE_OIL",
+      "image": 33,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "pantry"
+        ]
+      },
+      "slug": "chili-crisp",
+      "sku": "DEMO-FOOD_DRINK-CHILI_CRISP",
+      "image": 35,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "pantry"
+        ]
+      },
+      "slug": "garlic-herb-salt",
+      "sku": "DEMO-FOOD_DRINK-GARLIC_HERB_SALT",
+      "image": 37,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "pantry"
+        ]
+      },
+      "slug": "maple-granola",
+      "sku": "DEMO-FOOD_DRINK-MAPLE_GRANOLA",
+      "image": 39,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "preserves-spreads"
+        ]
+      },
+      "slug": "strawberry-jam",
+      "sku": "DEMO-FOOD_DRINK-STRAWBERRY_JAM",
+      "image": 41,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "preserves-spreads"
+        ]
+      },
+      "slug": "citrus-marmalade",
+      "sku": "DEMO-FOOD_DRINK-CITRUS_MARMALADE",
+      "image": 43,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "preserves-spreads"
+        ]
+      },
+      "slug": "almond-butter",
+      "sku": "DEMO-FOOD_DRINK-ALMOND_BUTTER",
+      "image": 45,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "preserves-spreads"
+        ]
+      },
+      "slug": "tahini",
+      "sku": "DEMO-FOOD_DRINK-TAHINI",
+      "image": 47,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "snacks"
+        ]
+      },
+      "slug": "dark-chocolate-bar",
+      "sku": "DEMO-FOOD_DRINK-DARK_CHOCOLATE_BAR",
+      "image": 49,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "snacks"
+        ]
+      },
+      "slug": "sea-salt-crackers",
+      "sku": "DEMO-FOOD_DRINK-SEA_SALT_CRACKERS",
+      "image": 51,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "snacks"
+        ]
+      },
+      "slug": "butter-shortbread",
+      "sku": "DEMO-FOOD_DRINK-BUTTER_SHORTBREAD",
+      "image": 53,
+      "gallery": []
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+<?php
+/**
+ * Title: Story
+ * Slug: woo-demo-beauty-wellness/story
+ * Categories: featured
+ * Description: Store-specific section for the Woo demo storefront.
+ */
+?>
+
+<!-- wp:group {"align":"full","metadata":{"name":"Collection story"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70","left":"var:preset|spacing|50","right":"var:preset|spacing|50"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained"},"backgroundColor":"theme-5"} --><div class="wp-block-group alignfull has-theme-5-background-color has-background" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--70);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--70);padding-left:var(--wp--preset--spacing--50)"><!-- wp:columns {"align":"wide","verticalAlignment":"center"} --><div class="wp-block-columns alignwide are-vertically-aligned-center"><!-- wp:column {"width":"50%"} --><div class="wp-block-column" style="flex-basis:50%"><!-- wp:image {"url":"<?php echo esc_url( get_stylesheet_directory_uri() ); ?>/assets/images/product-3.jpg","sizeSlug":"full","linkDestination":"none","aspectRatio":"1","scale":"cover"} --><figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_stylesheet_directory_uri() ); ?>/assets/images/product-3.jpg" alt="Beauty &amp; Wellness featured product" style="aspect-ratio:1;object-fit:cover"/></figure><!-- /wp:image --></div><!-- /wp:column --><!-- wp:column {"width":"50%"} --><div class="wp-block-column" style="flex-basis:50%"><!-- wp:heading {"level":2} --><h2 class="wp-block-heading">Find your rhythm</h2><!-- /wp:heading --><!-- wp:paragraph --><p>From a gentle cleanse to a quiet bath, explore the pieces that fit your daily routine.</p><!-- /wp:paragraph --><!-- wp:buttons --><div class="wp-block-buttons"><!-- wp:button --><div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( wc_get_page_permalink( "shop" ) ); ?>">Browse all products</a></div><!-- /wp:button --></div><!-- /wp:buttons --></div><!-- /wp:column --></div><!-- /wp:columns --></div><!-- /wp:group -->

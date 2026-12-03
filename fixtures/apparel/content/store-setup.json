@@ -1,0 +1,18 @@
+{
+  "attributes": [
+    {
+      "name": "color",
+      "slug": "color",
+      "type": "select",
+      "order_by": "menu_order",
+      "has_archives": false
+    },
+    {
+      "name": "size",
+      "slug": "size",
+      "type": "select",
+      "order_by": "menu_order",
+      "has_archives": false
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "meta": {
+    "title": "Home & Living",
+    "description": "A local WooCommerce demo catalog with Purple. Warm objects and everyday comforts for home.",
+    "author": "Woo Developer Advocacy",
+    "categories": [
+      "WooCommerce",
+      "Site"
+    ]
+  },
+  "landingPage": "/",
+  "preferredVersions": {
+    "php": "8.3",
+    "wp": "latest"
+  },
+  "login": true,
+  "steps": [
+    {
+      "step": "resetData"
+    },
+    {
+      "step": "setSiteOptions",
+      "options": {
+        "blogname": "Home & Living",
+        "blogdescription": "Warm objects and everyday comforts for home.",
+        "permalink_structure": "/%postname%/",
+        "woocommerce_currency": "USD",
+        "woocommerce_allow_tracking": "no"
+      }
+    },
+    {
+      "step": "importWxr",
+      "file": {
+        "resource": "bundled",
+        "path": "/content/site-content.wxr"
+      }
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "wordpress.org/plugins",
+        "slug": "woocommerce"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/woo-demo-store-setup.json",
+      "data": {
+        "resource": "bundled",
+        "path": "/content/store-setup.json"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/woo-demo-prepare-store.php",
+      "data": {
+        "resource": "bundled",
+        "path": "/content/prepare-store.php"
+      }
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php require_once '/wordpress/wp-load.php'; require '/wordpress/wp-content/woo-demo-prepare-store.php';"
+    },
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "wordpress.org/themes",
+        "slug": "purple"
+      },
+      "options": {
+        "activate": false
+      }
+    },
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "bundled",
+        "path": "/theme.zip"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "importWxr",
+      "file": {
+        "resource": "bundled",
+        "path": "/content/products.wxr"
+      }
+    },
+    {
+      "step": "mkdir",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import"
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000011-nesting-oak-side-tables.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000011-nesting-oak-side-tables.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000013-low-ash-stool.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000013-low-ash-stool.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000015-wall-mounted-oak-shelf.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000015-wall-mounted-oak-shelf.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000017-glazed-ceramic-table-lamp.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000017-glazed-ceramic-table-lamp.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000021-pleated-linen-lamp-shade.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000021-pleated-linen-lamp-shade.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000023-washed-linen-cushion-cover.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000023-washed-linen-cushion-cover.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000029-woven-cotton-throw.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000029-woven-cotton-throw.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000031-checkerboard-wool-rug.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000031-checkerboard-wool-rug.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000036-linen-table-runner.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000036-linen-table-runner.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000038-stoneware-dinner-plate.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000038-stoneware-dinner-plate.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000042-stoneware-cereal-bowl.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000042-stoneware-cereal-bowl.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000044-stoneware-serving-platter.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000044-stoneware-serving-platter.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000046-glass-water-carafe.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000046-glass-water-carafe.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000048-stoneware-bud-vase.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000048-stoneware-bud-vase.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000050-taper-holder-pair.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000050-taper-holder-pair.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000052-woven-storage-basket.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000052-woven-storage-basket.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/woo-demo-media-map.json",
+      "data": {
+        "resource": "bundled",
+        "path": "/content/media-map.json"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/woo-demo-link-media.php",
+      "data": {
+        "resource": "bundled",
+        "path": "/content/link-media.php"
+      }
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php require_once '/wordpress/wp-load.php'; require '/wordpress/wp-content/woo-demo-link-media.php';"
+    },
+    {
+      "step": "setSiteOptions",
+      "options": {
+        "woocommerce_coming_soon": "no",
+        "woocommerce_store_pages_only": "no"
+      }
+    }
+  ]
+}

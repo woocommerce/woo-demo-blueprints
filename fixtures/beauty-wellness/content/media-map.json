@@ -1,0 +1,491 @@
+{
+  "store": "beauty-wellness",
+  "expected": {
+    "products": 16,
+    "variations": 9
+  },
+  "terms": [
+    {
+      "taxonomy": "product_type",
+      "slug": "variable",
+      "name": "variable",
+      "parent": ""
+    },
+    {
+      "taxonomy": "product_cat",
+      "slug": "face",
+      "name": "Face",
+      "parent": ""
+    },
+    {
+      "taxonomy": "product_type",
+      "slug": "simple",
+      "name": "simple",
+      "parent": ""
+    },
+    {
+      "taxonomy": "product_cat",
+      "slug": "body",
+      "name": "Body",
+      "parent": ""
+    },
+    {
+      "taxonomy": "product_cat",
+      "slug": "bath",
+      "name": "Bath",
+      "parent": ""
+    },
+    {
+      "taxonomy": "product_cat",
+      "slug": "tools",
+      "name": "Tools",
+      "parent": ""
+    },
+    {
+      "taxonomy": "product_visibility",
+      "slug": "outofstock",
+      "name": "outofstock",
+      "parent": ""
+    }
+  ],
+  "media": {
+    "11": {
+      "file": "000011-gentle-cream-cleanser.jpg",
+      "title": "Gentle Cream Cleanser",
+      "alt": "Gentle Cream Cleanser on a plain light background"
+    },
+    "15": {
+      "file": "000015-daily-gel-cleanser.jpg",
+      "title": "Daily Gel Cleanser",
+      "alt": "Daily Gel Cleanser on a plain light background"
+    },
+    "17": {
+      "file": "000017-hydrating-toner.jpg",
+      "title": "Hydrating Toner",
+      "alt": "Hydrating Toner on a plain light background"
+    },
+    "19": {
+      "file": "000019-facial-mist.jpg",
+      "title": "Facial Mist",
+      "alt": "Facial Mist on a plain light background"
+    },
+    "21": {
+      "file": "000021-light-daily-moisturizer.jpg",
+      "title": "Light Daily Moisturizer",
+      "alt": "Light Daily Moisturizer on a plain light background"
+    },
+    "25": {
+      "file": "000025-rich-night-cream.jpg",
+      "title": "Rich Night Cream",
+      "alt": "Rich Night Cream on a plain light background"
+    },
+    "27": {
+      "file": "000027-facial-oil.jpg",
+      "title": "Facial Oil",
+      "alt": "Facial Oil on a plain light background"
+    },
+    "29": {
+      "file": "000029-lip-balm.jpg",
+      "title": "Lip Balm",
+      "alt": "Lip Balm on a plain light background"
+    },
+    "31": {
+      "file": "000031-hand-wash.jpg",
+      "title": "Hand Wash",
+      "alt": "Hand Wash on a plain light background"
+    },
+    "36": {
+      "file": "000036-hand-cream.jpg",
+      "title": "Hand Cream",
+      "alt": "Hand Cream on a plain light background"
+    },
+    "38": {
+      "file": "000038-body-wash.jpg",
+      "title": "Body Wash",
+      "alt": "Body Wash on a plain light background"
+    },
+    "40": {
+      "file": "000040-body-lotion.jpg",
+      "title": "Body Lotion",
+      "alt": "Body Lotion on a plain light background"
+    },
+    "42": {
+      "file": "000042-mineral-bath-soak.jpg",
+      "title": "Mineral Bath Soak",
+      "alt": "Mineral Bath Soak on a plain light background"
+    },
+    "46": {
+      "file": "000046-reusable-cotton-rounds.jpg",
+      "title": "Reusable Cotton Rounds",
+      "alt": "Reusable Cotton Rounds on a plain light background"
+    },
+    "48": {
+      "file": "000048-waffle-washcloth-set.jpg",
+      "title": "Waffle Washcloth Set",
+      "alt": "Waffle Washcloth Set on a plain light background"
+    },
+    "50": {
+      "file": "000050-travel-pouch.jpg",
+      "title": "Travel Pouch",
+      "alt": "Travel Pouch on a plain light background"
+    }
+  },
+  "entries": [
+    {
+      "type": "product",
+      "product_type": "variable",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "variable"
+        ],
+        "product_cat": [
+          "face"
+        ]
+      },
+      "slug": "gentle-cream-cleanser",
+      "sku": "DEMO-BEAUTY_WELLNESS-GENTLE_CREAM_CLEANSER",
+      "image": 11,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "gentle-cream-cleanser",
+      "stock_status": "instock",
+      "slug": "gentle-cream-cleanser-100-ml",
+      "sku": "DEMO-BEAUTY_WELLNESS-GENTLE_CREAM_CLEANSER-1",
+      "image": 11,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "gentle-cream-cleanser",
+      "stock_status": "instock",
+      "slug": "gentle-cream-cleanser-200-ml",
+      "sku": "DEMO-BEAUTY_WELLNESS-GENTLE_CREAM_CLEANSER-2",
+      "image": 11,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "face"
+        ]
+      },
+      "slug": "daily-gel-cleanser",
+      "sku": "DEMO-BEAUTY_WELLNESS-DAILY_GEL_CLEANSER",
+      "image": 15,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "face"
+        ]
+      },
+      "slug": "hydrating-toner",
+      "sku": "DEMO-BEAUTY_WELLNESS-HYDRATING_TONER",
+      "image": 17,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "face"
+        ]
+      },
+      "slug": "facial-mist",
+      "sku": "DEMO-BEAUTY_WELLNESS-FACIAL_MIST",
+      "image": 19,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "variable",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "variable"
+        ],
+        "product_cat": [
+          "face"
+        ]
+      },
+      "slug": "light-daily-moisturizer",
+      "sku": "DEMO-BEAUTY_WELLNESS-LIGHT_DAILY_MOISTURIZER",
+      "image": 21,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "light-daily-moisturizer",
+      "stock_status": "instock",
+      "slug": "light-daily-moisturizer-50-ml",
+      "sku": "DEMO-BEAUTY_WELLNESS-LIGHT_DAILY_MOISTURIZER-1",
+      "image": 21,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "light-daily-moisturizer",
+      "stock_status": "instock",
+      "slug": "light-daily-moisturizer-100-ml",
+      "sku": "DEMO-BEAUTY_WELLNESS-LIGHT_DAILY_MOISTURIZER-2",
+      "image": 21,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "face"
+        ]
+      },
+      "slug": "rich-night-cream",
+      "sku": "DEMO-BEAUTY_WELLNESS-RICH_NIGHT_CREAM",
+      "image": 25,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "face"
+        ]
+      },
+      "slug": "facial-oil",
+      "sku": "DEMO-BEAUTY_WELLNESS-FACIAL_OIL",
+      "image": 27,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "face"
+        ]
+      },
+      "slug": "lip-balm",
+      "sku": "DEMO-BEAUTY_WELLNESS-LIP_BALM",
+      "image": 29,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "variable",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "variable"
+        ],
+        "product_cat": [
+          "body"
+        ]
+      },
+      "slug": "hand-wash",
+      "sku": "DEMO-BEAUTY_WELLNESS-HAND_WASH",
+      "image": 31,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "hand-wash",
+      "stock_status": "instock",
+      "slug": "hand-wash-unscented",
+      "sku": "DEMO-BEAUTY_WELLNESS-HAND_WASH-1",
+      "image": 31,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "hand-wash",
+      "stock_status": "instock",
+      "slug": "hand-wash-lavender",
+      "sku": "DEMO-BEAUTY_WELLNESS-HAND_WASH-2",
+      "image": 31,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "hand-wash",
+      "stock_status": "instock",
+      "slug": "hand-wash-citrus",
+      "sku": "DEMO-BEAUTY_WELLNESS-HAND_WASH-3",
+      "image": 31,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "body"
+        ]
+      },
+      "slug": "hand-cream",
+      "sku": "DEMO-BEAUTY_WELLNESS-HAND_CREAM",
+      "image": 36,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "body"
+        ]
+      },
+      "slug": "body-wash",
+      "sku": "DEMO-BEAUTY_WELLNESS-BODY_WASH",
+      "image": 38,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "body"
+        ]
+      },
+      "slug": "body-lotion",
+      "sku": "DEMO-BEAUTY_WELLNESS-BODY_LOTION",
+      "image": 40,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "variable",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "variable"
+        ],
+        "product_cat": [
+          "bath"
+        ]
+      },
+      "slug": "mineral-bath-soak",
+      "sku": "DEMO-BEAUTY_WELLNESS-MINERAL_BATH_SOAK",
+      "image": 42,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "mineral-bath-soak",
+      "stock_status": "instock",
+      "slug": "mineral-bath-soak-250-g",
+      "sku": "DEMO-BEAUTY_WELLNESS-MINERAL_BATH_SOAK-1",
+      "image": 42,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "mineral-bath-soak",
+      "stock_status": "instock",
+      "slug": "mineral-bath-soak-500-g",
+      "sku": "DEMO-BEAUTY_WELLNESS-MINERAL_BATH_SOAK-2",
+      "image": 42,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "tools"
+        ]
+      },
+      "slug": "reusable-cotton-rounds",
+      "sku": "DEMO-BEAUTY_WELLNESS-REUSABLE_COTTON_ROUNDS",
+      "image": 46,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "tools"
+        ]
+      },
+      "slug": "waffle-washcloth-set",
+      "sku": "DEMO-BEAUTY_WELLNESS-WAFFLE_WASHCLOTH_SET",
+      "image": 48,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "outofstock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "tools"
+        ],
+        "product_visibility": [
+          "outofstock"
+        ]
+      },
+      "slug": "travel-pouch",
+      "sku": "DEMO-BEAUTY_WELLNESS-TRAVEL_POUCH",
+      "image": 50,
+      "gallery": []
+    }
+  ]
+}

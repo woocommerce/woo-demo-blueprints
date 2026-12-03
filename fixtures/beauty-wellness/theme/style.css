@@ -1,0 +1,60 @@
+/*
+Theme Name: Beauty & Wellness Demo Child
+Template: purple
+Version: 0.1.0
+Text Domain: woo-demo-beauty-wellness
+Update URI: https://example.invalid/woo-demo-storefronts/woo-demo-beauty-wellness
+Description: Store-specific storefront for the Woo demo catalog.
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+*/
+
+.demo-beauty-hero {
+	position: relative;
+	min-height: clamp(27rem, 58vh, 44rem);
+	padding: clamp(2rem, 5vw, 5rem);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	isolation: isolate;
+}
+
+.demo-beauty-hero::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background: rgba(0, 0, 0, 0.42);
+	z-index: -1;
+}
+
+.demo-beauty-hero-image {
+	position: absolute;
+	inset: 0;
+	margin: 0 !important;
+	width: 100%;
+	max-width: none;
+	z-index: -2;
+}
+
+.demo-beauty-hero .demo-beauty-hero-image img {
+	display: block;
+	width: 100%;
+	height: 100% !important;
+	object-fit: cover;
+	object-position: center 46%;
+}
+
+.demo-beauty-hero-content {
+	max-width: 39rem;
+	text-align: center;
+	color: #fff;
+}
+
+.demo-beauty-hero-content h2 {
+	margin-block: 0.35em 0.25em;
+	color: var(--wp--preset--color--theme-5);
+}
+
+.demo-beauty-hero-content .wp-block-buttons {
+	margin-top: 2rem;
+}

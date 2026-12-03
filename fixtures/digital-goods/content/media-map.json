@@ -1,0 +1,349 @@
+{
+  "store": "digital-goods",
+  "expected": {
+    "products": 12,
+    "variations": 4
+  },
+  "terms": [
+    {
+      "taxonomy": "product_type",
+      "slug": "variable",
+      "name": "variable",
+      "parent": ""
+    },
+    {
+      "taxonomy": "product_cat",
+      "slug": "printables",
+      "name": "Printables",
+      "parent": ""
+    },
+    {
+      "taxonomy": "product_type",
+      "slug": "simple",
+      "name": "simple",
+      "parent": ""
+    },
+    {
+      "taxonomy": "product_cat",
+      "slug": "templates",
+      "name": "Templates",
+      "parent": ""
+    },
+    {
+      "taxonomy": "product_cat",
+      "slug": "graphics",
+      "name": "Graphics",
+      "parent": ""
+    },
+    {
+      "taxonomy": "product_cat",
+      "slug": "guides",
+      "name": "Guides",
+      "parent": ""
+    }
+  ],
+  "media": {
+    "11": {
+      "file": "000011-perpetual-wall-calendar.jpg",
+      "title": "Perpetual Wall Calendar",
+      "alt": "Perpetual Wall Calendar on a plain light background"
+    },
+    "15": {
+      "file": "000015-weekly-desk-planner.jpg",
+      "title": "Weekly Desk Planner",
+      "alt": "Weekly Desk Planner on a plain light background"
+    },
+    "17": {
+      "file": "000017-botanical-art-print-set.jpg",
+      "title": "Botanical Art Print Set",
+      "alt": "Botanical Art Print Set on a plain light background"
+    },
+    "19": {
+      "file": "000019-recipe-card-set.jpg",
+      "title": "Recipe Card Set",
+      "alt": "Recipe Card Set on a plain light background"
+    },
+    "21": {
+      "file": "000021-budget-workbook.jpg",
+      "title": "Budget Workbook",
+      "alt": "Budget Workbook on a plain light background"
+    },
+    "23": {
+      "file": "000023-client-brief-template.jpg",
+      "title": "Client Brief Template",
+      "alt": "Client Brief Template on a plain light background"
+    },
+    "25": {
+      "file": "000025-content-calendar.jpg",
+      "title": "Content Calendar",
+      "alt": "Content Calendar on a plain light background"
+    },
+    "27": {
+      "file": "000027-botanical-wallpaper-pack.jpg",
+      "title": "Botanical Wallpaper Pack",
+      "alt": "Botanical Wallpaper Pack on a plain light background"
+    },
+    "29": {
+      "file": "000029-minimal-icon-set.jpg",
+      "title": "Minimal Icon Set",
+      "alt": "Minimal Icon Set on a plain light background"
+    },
+    "31": {
+      "file": "000031-social-tile-set.jpg",
+      "title": "Social Tile Set",
+      "alt": "Social Tile Set on a plain light background"
+    },
+    "35": {
+      "file": "000035-beginner-zine-guide.jpg",
+      "title": "Beginner Zine Guide",
+      "alt": "Beginner Zine Guide on a plain light background"
+    },
+    "37": {
+      "file": "000037-home-studio-checklist.jpg",
+      "title": "Home Studio Checklist",
+      "alt": "Home Studio Checklist on a plain light background"
+    }
+  },
+  "entries": [
+    {
+      "type": "product",
+      "product_type": "variable",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "variable"
+        ],
+        "product_cat": [
+          "printables"
+        ]
+      },
+      "slug": "perpetual-wall-calendar",
+      "sku": "DEMO-DIGITAL_GOODS-PERPETUAL_WALL_CALENDAR",
+      "image": 11,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "perpetual-wall-calendar",
+      "stock_status": "instock",
+      "slug": "perpetual-wall-calendar-a4",
+      "sku": "DEMO-DIGITAL_GOODS-PERPETUAL_WALL_CALENDAR-1",
+      "image": 11,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "perpetual-wall-calendar",
+      "stock_status": "instock",
+      "slug": "perpetual-wall-calendar-us-letter",
+      "sku": "DEMO-DIGITAL_GOODS-PERPETUAL_WALL_CALENDAR-2",
+      "image": 11,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "printables"
+        ]
+      },
+      "slug": "weekly-desk-planner",
+      "sku": "DEMO-DIGITAL_GOODS-WEEKLY_DESK_PLANNER",
+      "image": 15,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "printables"
+        ]
+      },
+      "slug": "botanical-art-print-set",
+      "sku": "DEMO-DIGITAL_GOODS-BOTANICAL_ART_PRINT_SET",
+      "image": 17,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "printables"
+        ]
+      },
+      "slug": "recipe-card-set",
+      "sku": "DEMO-DIGITAL_GOODS-RECIPE_CARD_SET",
+      "image": 19,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "templates"
+        ]
+      },
+      "slug": "budget-workbook",
+      "sku": "DEMO-DIGITAL_GOODS-BUDGET_WORKBOOK",
+      "image": 21,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "templates"
+        ]
+      },
+      "slug": "client-brief-template",
+      "sku": "DEMO-DIGITAL_GOODS-CLIENT_BRIEF_TEMPLATE",
+      "image": 23,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "templates"
+        ]
+      },
+      "slug": "content-calendar",
+      "sku": "DEMO-DIGITAL_GOODS-CONTENT_CALENDAR",
+      "image": 25,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "graphics"
+        ]
+      },
+      "slug": "botanical-wallpaper-pack",
+      "sku": "DEMO-DIGITAL_GOODS-BOTANICAL_WALLPAPER_PACK",
+      "image": 27,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "graphics"
+        ]
+      },
+      "slug": "minimal-icon-set",
+      "sku": "DEMO-DIGITAL_GOODS-MINIMAL_ICON_SET",
+      "image": 29,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "variable",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "variable"
+        ],
+        "product_cat": [
+          "graphics"
+        ]
+      },
+      "slug": "social-tile-set",
+      "sku": "DEMO-DIGITAL_GOODS-SOCIAL_TILE_SET",
+      "image": 31,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "social-tile-set",
+      "stock_status": "instock",
+      "slug": "social-tile-set-png",
+      "sku": "DEMO-DIGITAL_GOODS-SOCIAL_TILE_SET-1",
+      "image": 31,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "social-tile-set",
+      "stock_status": "instock",
+      "slug": "social-tile-set-svg",
+      "sku": "DEMO-DIGITAL_GOODS-SOCIAL_TILE_SET-2",
+      "image": 31,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "guides"
+        ]
+      },
+      "slug": "beginner-zine-guide",
+      "sku": "DEMO-DIGITAL_GOODS-BEGINNER_ZINE_GUIDE",
+      "image": 35,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "guides"
+        ]
+      },
+      "slug": "home-studio-checklist",
+      "sku": "DEMO-DIGITAL_GOODS-HOME_STUDIO_CHECKLIST",
+      "image": 37,
+      "gallery": []
+    }
+  ]
+}
