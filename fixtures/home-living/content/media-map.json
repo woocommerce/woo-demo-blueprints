@@ -1,0 +1,506 @@
+{
+  "store": "home-living",
+  "expected": {
+    "products": 16,
+    "variations": 11
+  },
+  "terms": [
+    {
+      "taxonomy": "product_type",
+      "slug": "simple",
+      "name": "simple",
+      "parent": ""
+    },
+    {
+      "taxonomy": "product_cat",
+      "slug": "furniture",
+      "name": "Furniture",
+      "parent": ""
+    },
+    {
+      "taxonomy": "product_type",
+      "slug": "variable",
+      "name": "variable",
+      "parent": ""
+    },
+    {
+      "taxonomy": "product_cat",
+      "slug": "lighting",
+      "name": "Lighting",
+      "parent": ""
+    },
+    {
+      "taxonomy": "product_cat",
+      "slug": "textiles",
+      "name": "Textiles",
+      "parent": ""
+    },
+    {
+      "taxonomy": "product_cat",
+      "slug": "tabletop",
+      "name": "Tabletop",
+      "parent": ""
+    },
+    {
+      "taxonomy": "product_cat",
+      "slug": "decor",
+      "name": "Decor",
+      "parent": ""
+    }
+  ],
+  "media": {
+    "11": {
+      "file": "000011-nesting-oak-side-tables.jpg",
+      "title": "Nesting Oak Side Tables",
+      "alt": "Nesting Oak Side Tables on a plain light background"
+    },
+    "13": {
+      "file": "000013-low-ash-stool.jpg",
+      "title": "Low Ash Stool",
+      "alt": "Low Ash Stool on a plain light background"
+    },
+    "15": {
+      "file": "000015-wall-mounted-oak-shelf.jpg",
+      "title": "Wall-Mounted Oak Shelf",
+      "alt": "Wall-Mounted Oak Shelf on a plain light background"
+    },
+    "17": {
+      "file": "000017-glazed-ceramic-table-lamp.jpg",
+      "title": "Glazed Ceramic Table Lamp",
+      "alt": "Glazed Ceramic Table Lamp on a plain light background"
+    },
+    "21": {
+      "file": "000021-pleated-linen-lamp-shade.jpg",
+      "title": "Pleated Linen Lamp Shade",
+      "alt": "Pleated Linen Lamp Shade on a plain light background"
+    },
+    "23": {
+      "file": "000023-washed-linen-cushion-cover.jpg",
+      "title": "Washed Linen Cushion Cover",
+      "alt": "Washed Linen Cushion Cover on a plain light background"
+    },
+    "29": {
+      "file": "000029-woven-cotton-throw.jpg",
+      "title": "Woven Cotton Throw",
+      "alt": "Woven Cotton Throw on a plain light background"
+    },
+    "31": {
+      "file": "000031-checkerboard-wool-rug.jpg",
+      "title": "Checkerboard Wool Rug",
+      "alt": "Checkerboard Wool Rug on a plain light background"
+    },
+    "36": {
+      "file": "000036-linen-table-runner.jpg",
+      "title": "Linen Table Runner",
+      "alt": "Linen Table Runner on a plain light background"
+    },
+    "38": {
+      "file": "000038-stoneware-dinner-plate.jpg",
+      "title": "Stoneware Dinner Plate",
+      "alt": "Stoneware Dinner Plate on a plain light background"
+    },
+    "42": {
+      "file": "000042-stoneware-cereal-bowl.jpg",
+      "title": "Stoneware Cereal Bowl",
+      "alt": "Stoneware Cereal Bowl on a plain light background"
+    },
+    "44": {
+      "file": "000044-stoneware-serving-platter.jpg",
+      "title": "Stoneware Serving Platter",
+      "alt": "Stoneware Serving Platter on a plain light background"
+    },
+    "46": {
+      "file": "000046-glass-water-carafe.jpg",
+      "title": "Glass Water Carafe",
+      "alt": "Glass Water Carafe on a plain light background"
+    },
+    "48": {
+      "file": "000048-stoneware-bud-vase.jpg",
+      "title": "Stoneware Bud Vase",
+      "alt": "Stoneware Bud Vase on a plain light background"
+    },
+    "50": {
+      "file": "000050-taper-holder-pair.jpg",
+      "title": "Taper Holder Pair",
+      "alt": "Taper Holder Pair on a plain light background"
+    },
+    "52": {
+      "file": "000052-woven-storage-basket.jpg",
+      "title": "Woven Storage Basket",
+      "alt": "Woven Storage Basket on a plain light background"
+    }
+  },
+  "entries": [
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "furniture"
+        ]
+      },
+      "slug": "nesting-oak-side-tables",
+      "sku": "DEMO-HOME_LIVING-NESTING_OAK_SIDE_TABLES",
+      "image": 11,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "furniture"
+        ]
+      },
+      "slug": "low-ash-stool",
+      "sku": "DEMO-HOME_LIVING-LOW_ASH_STOOL",
+      "image": 13,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "furniture"
+        ]
+      },
+      "slug": "wall-mounted-oak-shelf",
+      "sku": "DEMO-HOME_LIVING-WALL_MOUNTED_OAK_SHELF",
+      "image": 15,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "variable",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "variable"
+        ],
+        "product_cat": [
+          "lighting"
+        ]
+      },
+      "slug": "glazed-ceramic-table-lamp",
+      "sku": "DEMO-HOME_LIVING-GLAZED_CERAMIC_TABLE_LAMP",
+      "image": 17,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "glazed-ceramic-table-lamp",
+      "stock_status": "instock",
+      "slug": "glazed-ceramic-table-lamp-lilac",
+      "sku": "DEMO-HOME_LIVING-GLAZED_CERAMIC_TABLE_LAMP-1",
+      "image": 17,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "glazed-ceramic-table-lamp",
+      "stock_status": "outofstock",
+      "slug": "glazed-ceramic-table-lamp-chalk",
+      "sku": "DEMO-HOME_LIVING-GLAZED_CERAMIC_TABLE_LAMP-2",
+      "image": 17,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "lighting"
+        ]
+      },
+      "slug": "pleated-linen-lamp-shade",
+      "sku": "DEMO-HOME_LIVING-PLEATED_LINEN_LAMP_SHADE",
+      "image": 21,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "variable",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "variable"
+        ],
+        "product_cat": [
+          "textiles"
+        ]
+      },
+      "slug": "washed-linen-cushion-cover",
+      "sku": "DEMO-HOME_LIVING-WASHED_LINEN_CUSHION_COVER",
+      "image": 23,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "washed-linen-cushion-cover",
+      "stock_status": "instock",
+      "slug": "washed-linen-cushion-cover-oat",
+      "sku": "DEMO-HOME_LIVING-WASHED_LINEN_CUSHION_COVER-1",
+      "image": 23,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "washed-linen-cushion-cover",
+      "stock_status": "instock",
+      "slug": "washed-linen-cushion-cover-dusty-lilac",
+      "sku": "DEMO-HOME_LIVING-WASHED_LINEN_CUSHION_COVER-2",
+      "image": 23,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "washed-linen-cushion-cover",
+      "stock_status": "instock",
+      "slug": "washed-linen-cushion-cover-clay",
+      "sku": "DEMO-HOME_LIVING-WASHED_LINEN_CUSHION_COVER-3",
+      "image": 23,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "washed-linen-cushion-cover",
+      "stock_status": "instock",
+      "slug": "washed-linen-cushion-cover-olive",
+      "sku": "DEMO-HOME_LIVING-WASHED_LINEN_CUSHION_COVER-4",
+      "image": 23,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "textiles"
+        ]
+      },
+      "slug": "woven-cotton-throw",
+      "sku": "DEMO-HOME_LIVING-WOVEN_COTTON_THROW",
+      "image": 29,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "variable",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "variable"
+        ],
+        "product_cat": [
+          "textiles"
+        ]
+      },
+      "slug": "checkerboard-wool-rug",
+      "sku": "DEMO-HOME_LIVING-CHECKERBOARD_WOOL_RUG",
+      "image": 31,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "checkerboard-wool-rug",
+      "stock_status": "instock",
+      "slug": "checkerboard-wool-rug-3-x-5-ft",
+      "sku": "DEMO-HOME_LIVING-CHECKERBOARD_WOOL_RUG-1",
+      "image": 31,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "checkerboard-wool-rug",
+      "stock_status": "instock",
+      "slug": "checkerboard-wool-rug-5-x-7-ft",
+      "sku": "DEMO-HOME_LIVING-CHECKERBOARD_WOOL_RUG-2",
+      "image": 31,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "checkerboard-wool-rug",
+      "stock_status": "instock",
+      "slug": "checkerboard-wool-rug-8-x-10-ft",
+      "sku": "DEMO-HOME_LIVING-CHECKERBOARD_WOOL_RUG-3",
+      "image": 31,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "textiles"
+        ]
+      },
+      "slug": "linen-table-runner",
+      "sku": "DEMO-HOME_LIVING-LINEN_TABLE_RUNNER",
+      "image": 36,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "variable",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "variable"
+        ],
+        "product_cat": [
+          "tabletop"
+        ]
+      },
+      "slug": "stoneware-dinner-plate",
+      "sku": "DEMO-HOME_LIVING-STONEWARE_DINNER_PLATE",
+      "image": 38,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "stoneware-dinner-plate",
+      "stock_status": "instock",
+      "slug": "stoneware-dinner-plate-chalk",
+      "sku": "DEMO-HOME_LIVING-STONEWARE_DINNER_PLATE-1",
+      "image": 38,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "stoneware-dinner-plate",
+      "stock_status": "instock",
+      "slug": "stoneware-dinner-plate-lilac",
+      "sku": "DEMO-HOME_LIVING-STONEWARE_DINNER_PLATE-2",
+      "image": 38,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "tabletop"
+        ]
+      },
+      "slug": "stoneware-cereal-bowl",
+      "sku": "DEMO-HOME_LIVING-STONEWARE_CEREAL_BOWL",
+      "image": 42,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "tabletop"
+        ]
+      },
+      "slug": "stoneware-serving-platter",
+      "sku": "DEMO-HOME_LIVING-STONEWARE_SERVING_PLATTER",
+      "image": 44,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "tabletop"
+        ]
+      },
+      "slug": "glass-water-carafe",
+      "sku": "DEMO-HOME_LIVING-GLASS_WATER_CARAFE",
+      "image": 46,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "decor"
+        ]
+      },
+      "slug": "stoneware-bud-vase",
+      "sku": "DEMO-HOME_LIVING-STONEWARE_BUD_VASE",
+      "image": 48,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "decor"
+        ]
+      },
+      "slug": "taper-holder-pair",
+      "sku": "DEMO-HOME_LIVING-TAPER_HOLDER_PAIR",
+      "image": 50,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "simple",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "simple"
+        ],
+        "product_cat": [
+          "decor"
+        ]
+      },
+      "slug": "woven-storage-basket",
+      "sku": "DEMO-HOME_LIVING-WOVEN_STORAGE_BASKET",
+      "image": 52,
+      "gallery": []
+    }
+  ]
+}

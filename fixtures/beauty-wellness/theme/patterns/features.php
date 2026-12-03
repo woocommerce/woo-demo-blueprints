@@ -1,0 +1,10 @@
+<?php
+/**
+ * Title: Features
+ * Slug: woo-demo-beauty-wellness/features
+ * Categories: featured
+ * Description: Store-specific section for the Woo demo storefront.
+ */
+?>
+
+<!-- wp:group {"align":"full","metadata":{"name":"Store features"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70","left":"var:preset|spacing|50","right":"var:preset|spacing|50"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained"},"backgroundColor":"theme-5"} --><div class="wp-block-group alignfull has-theme-5-background-color has-background" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--70);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--70);padding-left:var(--wp--preset--spacing--50)"><!-- wp:heading {"align":"wide","level":2} --><h2 class="wp-block-heading alignwide">What you will find</h2><!-- /wp:heading --><!-- wp:columns {"align":"wide","verticalAlignment":"center"} --><div class="wp-block-columns alignwide are-vertically-aligned-center"><!-- wp:column --><div class="wp-block-column"><!-- wp:heading {"level":3} --><h3 class="wp-block-heading">Clear choices</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Browse by face, body, bath, or tools.</p><!-- /wp:paragraph --></div><!-- /wp:column --><!-- wp:column --><div class="wp-block-column"><!-- wp:heading {"level":3} --><h3 class="wp-block-heading">Find a size</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Select sizes on key products.</p><!-- /wp:paragraph --></div><!-- /wp:column --><!-- wp:column --><div class="wp-block-column"><!-- wp:heading {"level":3} --><h3 class="wp-block-heading">Choose a scent</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Explore available hand wash options.</p><!-- /wp:paragraph --></div><!-- /wp:column --><!-- wp:column --><div class="wp-block-column"><!-- wp:heading {"level":3} --><h3 class="wp-block-heading">Daily essentials</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Keep a short routine close at hand.</p><!-- /wp:paragraph --></div><!-- /wp:column --></div><!-- /wp:columns --></div><!-- /wp:group -->

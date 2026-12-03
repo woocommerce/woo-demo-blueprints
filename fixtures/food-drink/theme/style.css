@@ -1,0 +1,47 @@
+/*
+Theme Name: Food & Drink Demo Child
+Template: purple
+Version: 0.1.0
+Text Domain: woo-demo-food-drink
+Update URI: https://example.invalid/woo-demo-storefronts/woo-demo-food-drink
+Description: Store-specific storefront for the Woo demo catalog.
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+*/
+
+.demo-food-hero {
+	padding-block: clamp(2rem, 5vw, 5rem);
+}
+
+.demo-food-hero-columns {
+	gap: clamp(2rem, 5vw, 5rem);
+}
+
+.demo-food-hero-copy {
+	max-width: 30rem;
+}
+
+.demo-food-hero-copy h2 {
+	margin-block: 0.3em;
+}
+
+.demo-food-hero-copy .wp-block-buttons {
+	margin-top: 2rem;
+}
+
+.demo-food-hero-image {
+	margin: 0;
+}
+
+.demo-food-hero-image img {
+	display: block;
+	width: 100%;
+	aspect-ratio: 4 / 3;
+	object-fit: cover;
+}
+
+@media (max-width: 781px) {
+	.demo-food-hero-copy {
+		max-width: none;
+	}
+}

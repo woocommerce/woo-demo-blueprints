@@ -14,14 +14,18 @@ studio create --blueprint 'https://raw.githubusercontent.com/woocommerce/woo-dem
 
 This is a plain JSON Blueprint and does not depend on the Studio library listing. The sample-store ZIPs are separate.
 
-## Maintainer workflow
+## Maintain and build demo stores
 
-- The exporter needs Python 3.9+, Studio CLI, and the five designated demo sites (by default under `~/Studio`; override with `WOO_DEMO_STUDIO_ROOT`). Do not point it at a production or customer database. The source fixture sites are not in this checkout.
-- Set `WOO_DEMO_BLUEPRINT_VERSION` to a new version and run `python3 build.py`. Generated bundles and archives are ignored by Git.
-- Before release, review data, nested child themes, images and embedded PHP, confirm the code license and redistribution rights, and use a fresh Studio installation to smoke-test all five stores. Run `python3 verify_release.py <tag>` against the exact candidate ZIPs. This verifier is a structural check, not proof that a ZIP is free of private data or cleared for redistribution.
-- With those checks complete, follow [RELEASING.md](RELEASING.md).
+The catalog data, images, and child themes in [fixtures](fixtures/README.md) are the source of truth. Anyone can rebuild the ZIPs from a clean clone with Python 3.9+:
 
-This checkout is a release preparation snapshot. No bundles from it have been published.
+```sh
+python3 build_release.py v0.1.8
+python3 verify_release.py v0.1.8
+```
+
+The build requires no Studio sites, credentials, extra packages, or network access. It creates five ZIPs and a SHA-256 manifest in ignored `dist/`. The first command refuses to overwrite an existing version. Studio is needed only to smoke-test the installs. See [RELEASING.md](RELEASING.md) for the team release checklist.
+
+`build.py` is the legacy exporter for regenerating candidate data from local fictional Studio sites, not a prerequisite or publishing tool. Do not run it against real store data or replace fixtures with unreviewed exports.
 
 ## License
 

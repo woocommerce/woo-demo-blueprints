@@ -1,0 +1,256 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "meta": {
+    "title": "Food & Drink",
+    "description": "A local WooCommerce demo catalog with Purple. Coffee, tea, preserves, and pantry staples.",
+    "author": "Woo Developer Advocacy",
+    "categories": [
+      "WooCommerce",
+      "Site"
+    ]
+  },
+  "landingPage": "/",
+  "preferredVersions": {
+    "php": "8.3",
+    "wp": "latest"
+  },
+  "login": true,
+  "steps": [
+    {
+      "step": "resetData"
+    },
+    {
+      "step": "setSiteOptions",
+      "options": {
+        "blogname": "Food & Drink",
+        "blogdescription": "Coffee, tea, preserves, and pantry staples.",
+        "permalink_structure": "/%postname%/",
+        "woocommerce_currency": "USD",
+        "woocommerce_allow_tracking": "no"
+      }
+    },
+    {
+      "step": "importWxr",
+      "file": {
+        "resource": "bundled",
+        "path": "/content/site-content.wxr"
+      }
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "wordpress.org/plugins",
+        "slug": "woocommerce"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/woo-demo-store-setup.json",
+      "data": {
+        "resource": "bundled",
+        "path": "/content/store-setup.json"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/woo-demo-prepare-store.php",
+      "data": {
+        "resource": "bundled",
+        "path": "/content/prepare-store.php"
+      }
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php require_once '/wordpress/wp-load.php'; require '/wordpress/wp-content/woo-demo-prepare-store.php';"
+    },
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "wordpress.org/themes",
+        "slug": "purple"
+      },
+      "options": {
+        "activate": false
+      }
+    },
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "bundled",
+        "path": "/theme.zip"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "importWxr",
+      "file": {
+        "resource": "bundled",
+        "path": "/content/products.wxr"
+      }
+    },
+    {
+      "step": "mkdir",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import"
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000011-house-blend-coffee.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000011-house-blend-coffee.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000017-decaf-coffee.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000017-decaf-coffee.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000023-earl-grey-tea.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000023-earl-grey-tea.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000027-chamomile-tea.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000027-chamomile-tea.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000031-hojicha-tea.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000031-hojicha-tea.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000033-extra-virgin-olive-oil.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000033-extra-virgin-olive-oil.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000035-chili-crisp.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000035-chili-crisp.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000037-garlic-herb-salt.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000037-garlic-herb-salt.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000039-maple-granola.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000039-maple-granola.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000041-strawberry-jam.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000041-strawberry-jam.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000043-citrus-marmalade.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000043-citrus-marmalade.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000045-almond-butter.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000045-almond-butter.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000047-tahini.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000047-tahini.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000049-dark-chocolate-bar.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000049-dark-chocolate-bar.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000051-sea-salt-crackers.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000051-sea-salt-crackers.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/uploads/woo-demo-import/000053-butter-shortbread.jpg",
+      "data": {
+        "resource": "bundled",
+        "path": "/product-images/000053-butter-shortbread.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/woo-demo-media-map.json",
+      "data": {
+        "resource": "bundled",
+        "path": "/content/media-map.json"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/woo-demo-link-media.php",
+      "data": {
+        "resource": "bundled",
+        "path": "/content/link-media.php"
+      }
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php require_once '/wordpress/wp-load.php'; require '/wordpress/wp-content/woo-demo-link-media.php';"
+    },
+    {
+      "step": "setSiteOptions",
+      "options": {
+        "woocommerce_coming_soon": "no",
+        "woocommerce_store_pages_only": "no"
+      }
+    }
+  ]
+}

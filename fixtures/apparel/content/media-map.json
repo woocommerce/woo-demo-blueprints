@@ -1,0 +1,1212 @@
+{
+  "store": "apparel",
+  "expected": {
+    "products": 7,
+    "variations": 80
+  },
+  "terms": [
+    {
+      "taxonomy": "product_type",
+      "slug": "variable",
+      "name": "variable",
+      "parent": ""
+    },
+    {
+      "taxonomy": "product_cat",
+      "slug": "accessories",
+      "name": "Accessories",
+      "parent": ""
+    },
+    {
+      "taxonomy": "product_cat",
+      "slug": "men",
+      "name": "Men",
+      "parent": ""
+    },
+    {
+      "taxonomy": "product_cat",
+      "slug": "women",
+      "name": "Women",
+      "parent": ""
+    },
+    {
+      "taxonomy": "product_visibility",
+      "slug": "featured",
+      "name": "featured",
+      "parent": ""
+    },
+    {
+      "taxonomy": "pa_color",
+      "slug": "light-pink",
+      "name": "Light Pink",
+      "parent": ""
+    },
+    {
+      "taxonomy": "pa_color",
+      "slug": "navy-blue",
+      "name": "Navy Blue",
+      "parent": ""
+    },
+    {
+      "taxonomy": "pa_color",
+      "slug": "orange",
+      "name": "Orange",
+      "parent": ""
+    },
+    {
+      "taxonomy": "pa_color",
+      "slug": "yellow",
+      "name": "Yellow",
+      "parent": ""
+    },
+    {
+      "taxonomy": "pa_color",
+      "slug": "forest-green",
+      "name": "Forest Green",
+      "parent": ""
+    },
+    {
+      "taxonomy": "pa_color",
+      "slug": "navy",
+      "name": "Navy",
+      "parent": ""
+    },
+    {
+      "taxonomy": "pa_size",
+      "slug": "l",
+      "name": "L",
+      "parent": ""
+    },
+    {
+      "taxonomy": "pa_size",
+      "slug": "m",
+      "name": "M",
+      "parent": ""
+    },
+    {
+      "taxonomy": "pa_size",
+      "slug": "s",
+      "name": "S",
+      "parent": ""
+    },
+    {
+      "taxonomy": "pa_size",
+      "slug": "xl",
+      "name": "XL",
+      "parent": ""
+    },
+    {
+      "taxonomy": "product_cat",
+      "slug": "sweaters",
+      "name": "Sweaters",
+      "parent": ""
+    },
+    {
+      "taxonomy": "product_cat",
+      "slug": "crewnecks",
+      "name": "Crewnecks",
+      "parent": "sweaters"
+    },
+    {
+      "taxonomy": "pa_color",
+      "slug": "gray",
+      "name": "Gray",
+      "parent": ""
+    },
+    {
+      "taxonomy": "pa_size",
+      "slug": "xs",
+      "name": "XS",
+      "parent": ""
+    },
+    {
+      "taxonomy": "pa_color",
+      "slug": "black",
+      "name": "Black",
+      "parent": ""
+    },
+    {
+      "taxonomy": "pa_color",
+      "slug": "pink",
+      "name": "Pink",
+      "parent": ""
+    }
+  ],
+  "media": {
+    "946": {
+      "file": "000946-Product_beanie_navy_purple_theme_1.jpg",
+      "title": "Product_beanie_navy_purple_theme_1",
+      "alt": ""
+    },
+    "947": {
+      "file": "000947-Product_socks_green_purple_theme_1.jpg",
+      "title": "Product_socks_green_purple_theme_1",
+      "alt": ""
+    },
+    "948": {
+      "file": "000948-Model_green_sweater_blue-1-scaled.jpg",
+      "title": "Model_green_sweater_blue 1",
+      "alt": ""
+    },
+    "949": {
+      "file": "000949-Product_sweater2_navy_purple_theme_1.jpg",
+      "title": "Product_sweater2_navy_purple_theme_1",
+      "alt": ""
+    },
+    "950": {
+      "file": "000950-Product_sweater3_navy_purple_theme_1.jpg",
+      "title": "Product_sweater3_navy_purple_theme_1",
+      "alt": ""
+    },
+    "951": {
+      "file": "000951-Model_yellow_sweater-1-scaled.jpg",
+      "title": "Model_yellow_sweater 1",
+      "alt": ""
+    },
+    "952": {
+      "file": "000952-Product_scarf_pile_purple_theme_1-1.jpg",
+      "title": "Product_scarf_pile_purple_theme_1-1",
+      "alt": ""
+    },
+    "962": {
+      "file": "000962-Product_beanie_pink_purple_theme_1.jpg",
+      "title": "Product_beanie_pink_purple_theme_1",
+      "alt": ""
+    },
+    "963": {
+      "file": "000963-Product_beanie_orange_purple_theme_1.jpg",
+      "title": "Product_beanie_orange_purple_theme_1",
+      "alt": ""
+    },
+    "964": {
+      "file": "000964-Product_beanie_yellow_purple_theme_1.jpg",
+      "title": "Product_beanie_yellow_purple_theme_1",
+      "alt": ""
+    },
+    "965": {
+      "file": "000965-Product_socks_blue_purple_theme_1.jpg",
+      "title": "Product_socks_blue_purple_theme_1",
+      "alt": ""
+    },
+    "966": {
+      "file": "000966-Product_socks_yellow_purple_theme_1.jpg",
+      "title": "Product_socks_yellow_purple_theme_1",
+      "alt": ""
+    },
+    "967": {
+      "file": "000967-Product_sweater_green_purple_theme-4.jpg",
+      "title": "Product_sweater_green_purple_theme 4",
+      "alt": ""
+    },
+    "968": {
+      "file": "000968-Product_sweater_grey_purple_theme-1.jpg",
+      "title": "Product_sweater_grey_purple_theme 1",
+      "alt": ""
+    },
+    "969": {
+      "file": "000969-Product_sweater_yellow_purple_theme-9.jpg",
+      "title": "Product_sweater_yellow_purple_theme 9",
+      "alt": ""
+    },
+    "973": {
+      "file": "000973-Product_sweater2_grey_purple_theme_1.jpg",
+      "title": "Product_sweater2_grey_purple_theme_1",
+      "alt": ""
+    },
+    "974": {
+      "file": "000974-Product_sweater2_orange_purple_theme_1.jpg",
+      "title": "Product_sweater2_orange_purple_theme_1",
+      "alt": ""
+    },
+    "975": {
+      "file": "000975-Product_sweater3_pink_purple_theme_1.jpg",
+      "title": "Product_sweater3_pink_purple_theme_1",
+      "alt": ""
+    },
+    "976": {
+      "file": "000976-Product_sweater3_orange_purple_theme_1.jpg",
+      "title": "Product_sweater3_orange_purple_theme_1",
+      "alt": ""
+    },
+    "977": {
+      "file": "000977-Product_sweater4_green_purple_theme_1.jpg",
+      "title": "Product_sweater4_green_purple_theme_1",
+      "alt": ""
+    },
+    "978": {
+      "file": "000978-Product_sweater4_grey_purple_theme_1.jpg",
+      "title": "Product_sweater4_grey_purple_theme_1",
+      "alt": ""
+    },
+    "979": {
+      "file": "000979-Product_sweater4_orange_purple_theme_1.jpg",
+      "title": "Product_sweater4_orange_purple_theme_1",
+      "alt": ""
+    },
+    "980": {
+      "file": "000980-Product_scarf_black_purple_theme_1.jpg",
+      "title": "Product_scarf_black_purple_theme_1",
+      "alt": ""
+    },
+    "981": {
+      "file": "000981-Product_scarf_pink_purple_theme_1.jpg",
+      "title": "Product_scarf_pink_purple_theme_1",
+      "alt": ""
+    },
+    "982": {
+      "file": "000982-Product_scarf_orange_purple_theme_1.jpg",
+      "title": "Product_scarf_orange_purple_theme_1",
+      "alt": ""
+    },
+    "983": {
+      "file": "000983-Product_scarf_yellow_purple_theme_1.jpg",
+      "title": "Product_scarf_yellow_purple_theme_1",
+      "alt": ""
+    }
+  },
+  "entries": [
+    {
+      "type": "product",
+      "product_type": "variable",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "variable"
+        ],
+        "product_cat": [
+          "accessories",
+          "men",
+          "women"
+        ],
+        "product_visibility": [
+          "featured"
+        ],
+        "pa_color": [
+          "light-pink",
+          "navy-blue",
+          "orange",
+          "yellow"
+        ]
+      },
+      "slug": "ribbed-wool-beanie",
+      "sku": "",
+      "image": 946,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "ribbed-wool-beanie",
+      "stock_status": "instock",
+      "slug": "ribbed-wool-beanie-light-pink",
+      "sku": "",
+      "image": 962,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "ribbed-wool-beanie",
+      "stock_status": "instock",
+      "slug": "ribbed-wool-beanie-navy-blue",
+      "sku": "",
+      "image": 946,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "ribbed-wool-beanie",
+      "stock_status": "instock",
+      "slug": "ribbed-wool-beanie-orange",
+      "sku": "",
+      "image": 963,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "ribbed-wool-beanie",
+      "stock_status": "instock",
+      "slug": "ribbed-wool-beanie-yellow",
+      "sku": "",
+      "image": 964,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "variable",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "variable"
+        ],
+        "product_cat": [
+          "accessories",
+          "men",
+          "women"
+        ],
+        "product_visibility": [
+          "featured"
+        ],
+        "pa_color": [
+          "forest-green",
+          "navy",
+          "yellow"
+        ],
+        "pa_size": [
+          "l",
+          "m",
+          "s",
+          "xl"
+        ]
+      },
+      "slug": "ribbed-wool-socks",
+      "sku": "",
+      "image": 947,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "ribbed-wool-socks",
+      "stock_status": "instock",
+      "slug": "ribbed-wool-socks-forest-green-l",
+      "sku": "",
+      "image": 947,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "ribbed-wool-socks",
+      "stock_status": "instock",
+      "slug": "ribbed-wool-socks-navy-l",
+      "sku": "",
+      "image": 965,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "ribbed-wool-socks",
+      "stock_status": "instock",
+      "slug": "ribbed-wool-socks-yellow-l",
+      "sku": "",
+      "image": 966,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "ribbed-wool-socks",
+      "stock_status": "instock",
+      "slug": "ribbed-wool-socks-forest-green-m",
+      "sku": "",
+      "image": 947,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "ribbed-wool-socks",
+      "stock_status": "instock",
+      "slug": "ribbed-wool-socks-navy-m",
+      "sku": "",
+      "image": 965,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "ribbed-wool-socks",
+      "stock_status": "instock",
+      "slug": "ribbed-wool-socks-yellow-m",
+      "sku": "",
+      "image": 966,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "ribbed-wool-socks",
+      "stock_status": "instock",
+      "slug": "ribbed-wool-socks-forest-green-s",
+      "sku": "",
+      "image": 947,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "ribbed-wool-socks",
+      "stock_status": "instock",
+      "slug": "ribbed-wool-socks-navy-s",
+      "sku": "",
+      "image": 965,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "ribbed-wool-socks",
+      "stock_status": "instock",
+      "slug": "ribbed-wool-socks-yellow-s",
+      "sku": "",
+      "image": 966,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "ribbed-wool-socks",
+      "stock_status": "instock",
+      "slug": "ribbed-wool-socks-forest-green-xl",
+      "sku": "",
+      "image": 947,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "ribbed-wool-socks",
+      "stock_status": "instock",
+      "slug": "ribbed-wool-socks-navy-xl",
+      "sku": "",
+      "image": 965,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "ribbed-wool-socks",
+      "stock_status": "instock",
+      "slug": "ribbed-wool-socks-yellow-xl",
+      "sku": "",
+      "image": 966,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "variable",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "variable"
+        ],
+        "product_cat": [
+          "crewnecks",
+          "sweaters",
+          "women"
+        ],
+        "product_visibility": [
+          "featured"
+        ],
+        "pa_color": [
+          "forest-green",
+          "gray",
+          "yellow"
+        ],
+        "pa_size": [
+          "l",
+          "m",
+          "s",
+          "xl",
+          "xs"
+        ]
+      },
+      "slug": "classic-cashmere-crewneck-sweater",
+      "sku": "",
+      "image": 948,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "classic-cashmere-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "classic-cashmere-crewneck-sweater-forest-green-l",
+      "sku": "",
+      "image": 967,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "classic-cashmere-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "classic-cashmere-crewneck-sweater-gray-l",
+      "sku": "",
+      "image": 968,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "classic-cashmere-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "classic-cashmere-crewneck-sweater-yellow-l",
+      "sku": "",
+      "image": 969,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "classic-cashmere-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "classic-cashmere-crewneck-sweater-forest-green-m",
+      "sku": "",
+      "image": 967,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "classic-cashmere-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "classic-cashmere-crewneck-sweater-gray-m",
+      "sku": "",
+      "image": 968,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "classic-cashmere-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "classic-cashmere-crewneck-sweater-yellow-m",
+      "sku": "",
+      "image": 969,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "classic-cashmere-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "classic-cashmere-crewneck-sweater-forest-green-s",
+      "sku": "",
+      "image": 967,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "classic-cashmere-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "classic-cashmere-crewneck-sweater-gray-s",
+      "sku": "",
+      "image": 968,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "classic-cashmere-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "classic-cashmere-crewneck-sweater-yellow-s",
+      "sku": "",
+      "image": 969,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "classic-cashmere-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "classic-cashmere-crewneck-sweater-forest-green-xl",
+      "sku": "",
+      "image": 967,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "classic-cashmere-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "classic-cashmere-crewneck-sweater-gray-xl",
+      "sku": "",
+      "image": 968,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "classic-cashmere-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "classic-cashmere-crewneck-sweater-yellow-xl",
+      "sku": "",
+      "image": 969,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "classic-cashmere-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "classic-cashmere-crewneck-sweater-forest-green-xs",
+      "sku": "",
+      "image": 967,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "classic-cashmere-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "classic-cashmere-crewneck-sweater-gray-xs",
+      "sku": "",
+      "image": 968,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "classic-cashmere-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "classic-cashmere-crewneck-sweater-yellow-xs",
+      "sku": "",
+      "image": 969,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "variable",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "variable"
+        ],
+        "product_cat": [
+          "crewnecks",
+          "sweaters",
+          "women"
+        ],
+        "product_visibility": [
+          "featured"
+        ],
+        "pa_color": [
+          "gray",
+          "navy",
+          "orange"
+        ],
+        "pa_size": [
+          "l",
+          "m",
+          "s",
+          "xl",
+          "xs"
+        ]
+      },
+      "slug": "heavyweight-wool-crewneck-sweater",
+      "sku": "",
+      "image": 949,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "heavyweight-wool-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "heavyweight-wool-crewneck-sweater-gray-l",
+      "sku": "",
+      "image": 973,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "heavyweight-wool-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "heavyweight-wool-crewneck-sweater-navy-l",
+      "sku": "",
+      "image": 949,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "heavyweight-wool-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "heavyweight-wool-crewneck-sweater-orange-l",
+      "sku": "",
+      "image": 974,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "heavyweight-wool-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "heavyweight-wool-crewneck-sweater-gray-m",
+      "sku": "",
+      "image": 973,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "heavyweight-wool-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "heavyweight-wool-crewneck-sweater-navy-m",
+      "sku": "",
+      "image": 949,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "heavyweight-wool-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "heavyweight-wool-crewneck-sweater-orange-m",
+      "sku": "",
+      "image": 974,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "heavyweight-wool-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "heavyweight-wool-crewneck-sweater-gray-s",
+      "sku": "",
+      "image": 973,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "heavyweight-wool-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "heavyweight-wool-crewneck-sweater-navy-s",
+      "sku": "",
+      "image": 949,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "heavyweight-wool-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "heavyweight-wool-crewneck-sweater-orange-s",
+      "sku": "",
+      "image": 974,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "heavyweight-wool-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "heavyweight-wool-crewneck-sweater-gray-xl",
+      "sku": "",
+      "image": 973,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "heavyweight-wool-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "heavyweight-wool-crewneck-sweater-navy-xl",
+      "sku": "",
+      "image": 949,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "heavyweight-wool-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "heavyweight-wool-crewneck-sweater-orange-xl",
+      "sku": "",
+      "image": 974,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "heavyweight-wool-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "heavyweight-wool-crewneck-sweater-gray-xs",
+      "sku": "",
+      "image": 973,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "heavyweight-wool-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "heavyweight-wool-crewneck-sweater-navy-xs",
+      "sku": "",
+      "image": 949,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "heavyweight-wool-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "heavyweight-wool-crewneck-sweater-orange-xs",
+      "sku": "",
+      "image": 974,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "variable",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "variable"
+        ],
+        "product_cat": [
+          "crewnecks",
+          "men",
+          "sweaters"
+        ],
+        "product_visibility": [
+          "featured"
+        ],
+        "pa_color": [
+          "light-pink",
+          "navy",
+          "orange"
+        ],
+        "pa_size": [
+          "l",
+          "m",
+          "s",
+          "xl",
+          "xs"
+        ]
+      },
+      "slug": "classic-merino-wool-crewneck-sweater",
+      "sku": "",
+      "image": 950,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "classic-merino-wool-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "classic-merino-wool-crewneck-sweater-navy-l",
+      "sku": "",
+      "image": 950,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "classic-merino-wool-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "classic-merino-wool-crewneck-sweater-light-pink-l",
+      "sku": "",
+      "image": 975,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "classic-merino-wool-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "classic-merino-wool-crewneck-sweater-orange-l",
+      "sku": "",
+      "image": 976,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "classic-merino-wool-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "classic-merino-wool-crewneck-sweater-navy-m",
+      "sku": "",
+      "image": 950,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "classic-merino-wool-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "classic-merino-wool-crewneck-sweater-light-pink-m",
+      "sku": "",
+      "image": 975,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "classic-merino-wool-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "classic-merino-wool-crewneck-sweater-orange-m",
+      "sku": "",
+      "image": 976,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "classic-merino-wool-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "classic-merino-wool-crewneck-sweater-navy-s",
+      "sku": "",
+      "image": 950,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "classic-merino-wool-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "classic-merino-wool-crewneck-sweater-light-pink-s",
+      "sku": "",
+      "image": 975,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "classic-merino-wool-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "classic-merino-wool-crewneck-sweater-orange-s",
+      "sku": "",
+      "image": 976,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "classic-merino-wool-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "classic-merino-wool-crewneck-sweater-navy-xl",
+      "sku": "",
+      "image": 950,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "classic-merino-wool-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "classic-merino-wool-crewneck-sweater-light-pink-xl",
+      "sku": "",
+      "image": 975,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "classic-merino-wool-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "classic-merino-wool-crewneck-sweater-orange-xl",
+      "sku": "",
+      "image": 976,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "classic-merino-wool-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "classic-merino-wool-crewneck-sweater-navy-xs",
+      "sku": "",
+      "image": 950,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "classic-merino-wool-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "classic-merino-wool-crewneck-sweater-light-pink-xs",
+      "sku": "",
+      "image": 975,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "classic-merino-wool-crewneck-sweater",
+      "stock_status": "instock",
+      "slug": "classic-merino-wool-crewneck-sweater-orange-xs",
+      "sku": "",
+      "image": 976,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "variable",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "variable"
+        ],
+        "product_cat": [
+          "sweaters",
+          "women"
+        ],
+        "product_visibility": [
+          "featured"
+        ],
+        "pa_color": [
+          "forest-green",
+          "gray",
+          "orange"
+        ],
+        "pa_size": [
+          "l",
+          "m",
+          "s",
+          "xl",
+          "xs"
+        ]
+      },
+      "slug": "heavyweight-wool-turtleneck-sweater",
+      "sku": "",
+      "image": 951,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "heavyweight-wool-turtleneck-sweater",
+      "stock_status": "instock",
+      "slug": "heavyweight-wool-turtleneck-sweater-forest-green-l",
+      "sku": "",
+      "image": 977,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "heavyweight-wool-turtleneck-sweater",
+      "stock_status": "instock",
+      "slug": "heavyweight-wool-turtleneck-sweater-gray-l",
+      "sku": "",
+      "image": 978,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "heavyweight-wool-turtleneck-sweater",
+      "stock_status": "instock",
+      "slug": "heavyweight-wool-turtleneck-sweater-orange-l",
+      "sku": "",
+      "image": 979,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "heavyweight-wool-turtleneck-sweater",
+      "stock_status": "instock",
+      "slug": "heavyweight-wool-turtleneck-sweater-forest-green-m",
+      "sku": "",
+      "image": 977,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "heavyweight-wool-turtleneck-sweater",
+      "stock_status": "instock",
+      "slug": "heavyweight-wool-turtleneck-sweater-gray-m",
+      "sku": "",
+      "image": 978,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "heavyweight-wool-turtleneck-sweater",
+      "stock_status": "instock",
+      "slug": "heavyweight-wool-turtleneck-sweater-orange-m",
+      "sku": "",
+      "image": 979,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "heavyweight-wool-turtleneck-sweater",
+      "stock_status": "instock",
+      "slug": "heavyweight-wool-turtleneck-sweater-forest-green-s",
+      "sku": "",
+      "image": 977,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "heavyweight-wool-turtleneck-sweater",
+      "stock_status": "instock",
+      "slug": "heavyweight-wool-turtleneck-sweater-gray-s",
+      "sku": "",
+      "image": 978,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "heavyweight-wool-turtleneck-sweater",
+      "stock_status": "instock",
+      "slug": "heavyweight-wool-turtleneck-sweater-orange-s",
+      "sku": "",
+      "image": 979,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "heavyweight-wool-turtleneck-sweater",
+      "stock_status": "instock",
+      "slug": "heavyweight-wool-turtleneck-sweater-forest-green-xl",
+      "sku": "",
+      "image": 977,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "heavyweight-wool-turtleneck-sweater",
+      "stock_status": "instock",
+      "slug": "heavyweight-wool-turtleneck-sweater-gray-xl",
+      "sku": "",
+      "image": 978,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "heavyweight-wool-turtleneck-sweater",
+      "stock_status": "instock",
+      "slug": "heavyweight-wool-turtleneck-sweater-orange-xl",
+      "sku": "",
+      "image": 979,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "heavyweight-wool-turtleneck-sweater",
+      "stock_status": "instock",
+      "slug": "heavyweight-wool-turtleneck-sweater-forest-green-xs",
+      "sku": "",
+      "image": 977,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "heavyweight-wool-turtleneck-sweater",
+      "stock_status": "instock",
+      "slug": "heavyweight-wool-turtleneck-sweater-gray-xs",
+      "sku": "",
+      "image": 978,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "heavyweight-wool-turtleneck-sweater",
+      "stock_status": "instock",
+      "slug": "heavyweight-wool-turtleneck-sweater-orange-xs",
+      "sku": "",
+      "image": 979,
+      "gallery": []
+    },
+    {
+      "type": "product",
+      "product_type": "variable",
+      "stock_status": "instock",
+      "terms": {
+        "product_type": [
+          "variable"
+        ],
+        "product_cat": [
+          "accessories",
+          "women"
+        ],
+        "product_visibility": [
+          "featured"
+        ],
+        "pa_color": [
+          "black",
+          "orange",
+          "pink",
+          "yellow"
+        ]
+      },
+      "slug": "lightweight-cashmere-blend-scarf",
+      "sku": "",
+      "image": 952,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "lightweight-cashmere-blend-scarf",
+      "stock_status": "instock",
+      "slug": "lightweight-cashmere-blend-scarf-black",
+      "sku": "",
+      "image": 980,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "lightweight-cashmere-blend-scarf",
+      "stock_status": "instock",
+      "slug": "lightweight-cashmere-blend-scarf-pink",
+      "sku": "",
+      "image": 981,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "lightweight-cashmere-blend-scarf",
+      "stock_status": "instock",
+      "slug": "lightweight-cashmere-blend-scarf-orange",
+      "sku": "",
+      "image": 982,
+      "gallery": []
+    },
+    {
+      "type": "product_variation",
+      "parent_slug": "lightweight-cashmere-blend-scarf",
+      "stock_status": "instock",
+      "slug": "lightweight-cashmere-blend-scarf-yellow",
+      "sku": "",
+      "image": 983,
+      "gallery": []
+    }
+  ]
+}

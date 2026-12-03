@@ -1,12 +1,22 @@
 # Releasing a Blueprint version
 
-1. Obtain approval for public redistribution of the source and the assets, and finish the privacy review. Use a new version when bundle bytes change; do not replace a published version.
-2. Build the five bundles and verify the exact files. Use a new disposable site for each import. Check the active theme, storefront, product and variation counts, stock, images, and cleanup. Validate a ZIP import, not just its unpacked JSON.
-3. Set `version=v0.1.7` (or your chosen version). From the intended source commit run:
+Any maintainer with write access can cut a release. No personal Studio site, account token in the repo, or access to the old generator's working directory is required.
+
+1. Review fixture changes, including images, data, themes and embedded PHP. Start from the approved source commit. Pick a new tag; never overwrite an existing release.
+2. From a clean clone, build the files:
    ```sh
-   python3 verify_release.py "$version" > "dist/SHA256SUMS-$version.txt" &&
-   git tag -a "$version" -m "Woo demo Blueprints $version"
+   version=v0.1.8
+   python3 build_release.py "$version"
+   python3 verify_release.py "$version"
+   (cd dist && shasum -a 256 -c "SHA256SUMS-$version.txt")
    ```
-4. Push the reviewed source and the individual tag to the approved repository. Create a **draft** GitHub Release for that tag, with the five `dist/*-$version.zip` files and `dist/SHA256SUMS-$version.txt`. Keep the ZIPs out of Git. Do not use the auto-generated source ZIP as a Blueprint package.
-5. Publish the release after review, then fetch each asset signed out and compare its SHA-256. Smoke-test the public download path before adding or switching Developer Blog redirects.
-6. Have the Developer Blog temporarily redirect `/blueprints/<store>.zip` to the exact release asset for that store. Keep the previous release intact so the redirect can be rolled back. No redirect is configured by this repo.
+3. Import the exact ZIPs into five new disposable Studio sites. Confirm the storefront and active theme, expected product and variation counts, variable product choices, stock, featured images, and the Shop, Cart, Checkout and My Account pages. Structural checks and checksum matches do not replace these runtime tests.
+4. Tag the reviewed commit and create a draft release:
+   ```sh
+   git tag -a "$version" -m "Woo demo Blueprints $version"
+   git push origin "refs/tags/${version}"
+   gh release create "$version" dist/*-"$version".zip "dist/SHA256SUMS-$version.txt" \
+     --draft --verify-tag --title "Woo demo Blueprints $version"
+   ```
+   The GitHub UI works too. Attach the five built ZIPs and checksum manifest, not GitHub's automatically generated source ZIP.
+5. Publish after review. Download each ZIP anonymously and verify it against the checksum manifest. Update any Developer Blog redirects to the versioned ZIP download URLs only after the release is public and verified. Keep the previous release for rollback.

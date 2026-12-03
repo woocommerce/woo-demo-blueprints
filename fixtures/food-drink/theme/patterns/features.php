@@ -1,0 +1,10 @@
+<?php
+/**
+ * Title: Features
+ * Slug: woo-demo-food-drink/features
+ * Categories: featured
+ * Description: Store-specific section for the Woo demo storefront.
+ */
+?>
+
+<!-- wp:group {"align":"full","metadata":{"name":"Store features"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70","left":"var:preset|spacing|50","right":"var:preset|spacing|50"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained"},"backgroundColor":"theme-5"} --><div class="wp-block-group alignfull has-theme-5-background-color has-background" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--70);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--70);padding-left:var(--wp--preset--spacing--50)"><!-- wp:heading {"align":"wide","level":2} --><h2 class="wp-block-heading alignwide">What you will find</h2><!-- /wp:heading --><!-- wp:columns {"align":"wide","verticalAlignment":"center"} --><div class="wp-block-columns alignwide are-vertically-aligned-center"><!-- wp:column --><div class="wp-block-column"><!-- wp:heading {"level":3} --><h3 class="wp-block-heading">Morning favorites</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Start with coffee, tea, and preserves.</p><!-- /wp:paragraph --></div><!-- /wp:column --><!-- wp:column --><div class="wp-block-column"><!-- wp:heading {"level":3} --><h3 class="wp-block-heading">Pantry staples</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Useful ingredients for daily meals.</p><!-- /wp:paragraph --></div><!-- /wp:column --><!-- wp:column --><div class="wp-block-column"><!-- wp:heading {"level":3} --><h3 class="wp-block-heading">Different formats</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Choose coffee and tea variations.</p><!-- /wp:paragraph --></div><!-- /wp:column --><!-- wp:column --><div class="wp-block-column"><!-- wp:heading {"level":3} --><h3 class="wp-block-heading">Small additions</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Finish the basket with a snack.</p><!-- /wp:paragraph --></div><!-- /wp:column --></div><!-- /wp:columns --></div><!-- /wp:group -->
